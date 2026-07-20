@@ -10,6 +10,11 @@ This project demonstrates real-time 3-axis accelerometer data acquisition from a
 
 The application features a touch-responsive display for mode switching and is optimized for the Cheap Yellow Display (CYD) development board.
 
+
+![Logo](images/648113e4-0686-41d0-bbb1-bba4ec27b9fc.jpeg)
+
+
+
 ## Hardware Required
 
 * **ESP32 Cheap Yellow Display (CYD)** development board
